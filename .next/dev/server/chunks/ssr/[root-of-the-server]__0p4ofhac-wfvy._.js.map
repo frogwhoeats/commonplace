@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///home/frogwhoeats/commonplace/app/page.tsx"],"sourcesContent":["import { React } from 'react';\n\nexport default function Page() {\n\treturn (\n\t\t<h1>Hello World!!</h1>\n\t)\n}\n"],"names":["Page"],"mappings":";;;;;;AAEe,SAASA;IACvB,qBACC,8OAAC;kBAAG;;;;;;AAEN"}}]
+}

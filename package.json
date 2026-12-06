@@ -1,0 +1,37 @@
+{
+  "name": "commonplace",
+  "version": "0.0.1",
+  "description": "commonplace is a community-driven blogging platform where anyone can explore, read, and share ideas through blogs.",
+  "keywords": [
+    "blogs",
+    "community-driven",
+    "safe-place"
+  ],
+  "homepage": "https://github.com/frogwhoeats/commonplace#readme",
+  "bugs": {
+    "url": "https://github.com/frogwhoeats/commonplace/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/frogwhoeats/commonplace.git"
+  },
+  "license": "ISC",
+  "author": "Gourav Sharma",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "typescript": "7.0.2"
+  }
+}
